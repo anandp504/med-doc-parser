@@ -1,0 +1,374 @@
+{
+  "status": "needs_review",
+  "source_file": "Lymphoma_Guidelines-2026.pdf",
+  "explicit_definitions_by_chapter": {
+    "8-10": [
+      {
+        "term": "DLBCL",
+        "expansion": "Diffuse Large B-Cell Lymphoma",
+        "source_page": 8,
+        "quote": "Diffuse Large B-Cell Lymphoma (DLBCL)"
+      },
+      {
+        "term": "PMBCL",
+        "expansion": "Primary Mediastinal B-Cell Lymphoma",
+        "source_page": 8,
+        "quote": "Primary Mediastinal B-Cell Lymphoma (PMBCL)"
+      },
+      {
+        "term": "EOT",
+        "expansion": "End-of-treatment",
+        "source_page": 9,
+        "quote": "End-of-treatment (EOT)"
+      },
+      {
+        "term": "CMR",
+        "expansion": "Complete Metabolic Response",
+        "source_page": 9,
+        "quote": "Complete Metabolic Response (CMR)"
+      },
+      {
+        "term": "PR",
+        "expansion": "Partial Response",
+        "source_page": 9,
+        "quote": "Partial Response (PR)"
+      },
+      {
+        "term": "DHL",
+        "expansion": "Double-Hit Lymphoma",
+        "source_page": 9,
+        "quote": "Double-Hit Lymphoma (DHL)"
+      }
+    ],
+    "14-17": [
+      {
+        "term": "ASCT",
+        "expansion": "Autologous Stem Cell Transplant",
+        "source_page": 15,
+        "quote": "Autologous Stem Cell Transplant (ASCT)"
+      }
+    ],
+    "23-24": [
+      {
+        "term": "CR",
+        "expansion": "Complete Response",
+        "source_page": 24,
+        "quote": "Complete Response (CR)"
+      },
+      {
+        "term": "PR",
+        "expansion": "Partial Response",
+        "source_page": 24,
+        "quote": "Partial Response (PR)"
+      }
+    ]
+  },
+  "model": "openai/medgemma2:e4b-q4_K_M",
+  "docetl_seconds": 370.43,
+  "pages": [
+    {
+      "source_page": 8,
+      "chapter": "8-10",
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "Confirmed DLBCL on Final Histopathology",
+          "destination": "Proceed to fitness assessment before deciding treatment intent and regimen",
+          "condition_quote": "Confirmed DLBCL on Final Histopathology",
+          "destination_quote": "Proceed to fitness assessment before deciding treatment intent and regimen",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Normal cardiac function (LVEF ≥ 50%)",
+          "destination": "✓ FIT for R-CHOP",
+          "condition_quote": "Normal cardiac function (LVEF ≥ 50%)",
+          "destination_quote": "✓ FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Age < 70 years (relative threshold)",
+          "destination": "✓ FIT for R-CHOP",
+          "condition_quote": "Age < 70 years (relative threshold)",
+          "destination_quote": "✓ FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "No uncontrolled comorbidities: - CAD without RWMA / recent MI - DM without end-organ damage - No recent CVA - No CKD-ESRD",
+          "destination": "✓ FIT for R-CHOP",
+          "condition_quote": "No uncontrolled comorbidities: - CAD without RWMA / recent MI - DM without end-organ damage - No recent CVA - No CKD-ESRD",
+          "destination_quote": "✓ FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Significant cardiac dysfunction",
+          "destination": "✗ NOT FIT for R-CHOP",
+          "condition_quote": "Significant cardiac dysfunction",
+          "destination_quote": "✗ NOT FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Age > 70 years with frailty",
+          "destination": "✗ NOT FIT for R-CHOP",
+          "condition_quote": "Age > 70 years with frailty",
+          "destination_quote": "✗ NOT FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Uncontrolled DM with end-organ damage",
+          "destination": "✗ NOT FIT for R-CHOP",
+          "condition_quote": "Uncontrolled DM with end-organ damage",
+          "destination_quote": "✗ NOT FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Recent CVA or CKD-ESRD",
+          "destination": "✗ NOT FIT for R-CHOP",
+          "condition_quote": "Recent CVA or CKD-ESRD",
+          "destination_quote": "✗ NOT FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "≥1 comorbidity may still allow R-CHOP - physician judgement required",
+          "destination": "✓ FIT for R-CHOP",
+          "condition_quote": "≥1 comorbidity may still allow R-CHOP - physician judgement required",
+          "destination_quote": "✓ FIT for R-CHOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Significant cardiac dysfunction",
+          "destination": "See Step 5 for unfit/frail regimens",
+          "condition_quote": "Significant cardiac dysfunction",
+          "destination_quote": "See Step 5 for unfit/frail regimens",
+          "target_heading": {
+            "step": "5",
+            "page": 10,
+            "heading": "STEP 5 - REGIMENS FOR PATIENTS NOT FIT FOR R-CHOP"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Age > 70 years with frailty",
+          "destination": "See Step 5 for unfit/frail regimens",
+          "condition_quote": "Age > 70 years with frailty",
+          "destination_quote": "See Step 5 for unfit/frail regimens",
+          "target_heading": {
+            "step": "5",
+            "page": 10,
+            "heading": "STEP 5 - REGIMENS FOR PATIENTS NOT FIT FOR R-CHOP"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Uncontrolled DM with end-organ damage",
+          "destination": "See Step 5 for unfit/frail regimens",
+          "condition_quote": "Uncontrolled DM with end-organ damage",
+          "destination_quote": "See Step 5 for unfit/frail regimens",
+          "target_heading": {
+            "step": "5",
+            "page": 10,
+            "heading": "STEP 5 - REGIMENS FOR PATIENTS NOT FIT FOR R-CHOP"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Recent CVA or CKD-ESRD",
+          "destination": "See Step 5 for unfit/frail regimens",
+          "condition_quote": "Recent CVA or CKD-ESRD",
+          "destination_quote": "See Step 5 for unfit/frail regimens",
+          "target_heading": {
+            "step": "5",
+            "page": 10,
+            "heading": "STEP 5 - REGIMENS FOR PATIENTS NOT FIT FOR R-CHOP"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Stage I & II Disease - Limited Stage",
+          "destination": "STEP 2 - STAGE-BASED TREATMENT: FIT PATIENTS",
+          "condition_quote": "Stage I & II Disease - Limited Stage",
+          "destination_quote": "STEP 2 - STAGE-BASED TREATMENT: FIT PATIENTS",
+          "target_heading": {
+            "step": "2",
+            "page": 8,
+            "heading": "STEP 2 - STAGE-BASED TREATMENT: FIT PATIENTS"
+          },
+          "review_notes": []
+        }
+      ]
+    },
+    {
+      "source_page": 14,
+      "chapter": "14-17",
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "DLBCL - Unfit (not frail)",
+          "destination": "R-miniCHOP / R-CEOP / R-CGOP",
+          "condition_quote": "DLBCL - Unfit (not frail)",
+          "destination_quote": "R-miniCHOP / R-CEOP / R-CGOP",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "DLBCL - Frail / palliative",
+          "destination": "BR or R-PEP-C",
+          "condition_quote": "DLBCL - Frail / palliative",
+          "destination_quote": "BR or R-PEP-C",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "PMBCL - fit, central access",
+          "destination": "DA-EPOCH-R",
+          "condition_quote": "PMBCL - fit, central access",
+          "destination_quote": "DA-EPOCH-R",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "PMBCL - no central access",
+          "destination": "R-CHOP ± RT",
+          "condition_quote": "PMBCL - no central access",
+          "destination_quote": "R-CHOP ± RT",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Relapse AFTER 12 months of R-CHOP completion",
+          "destination": "Step 3A",
+          "condition_quote": "Relapse AFTER 12 months of R-CHOP completion",
+          "destination_quote": "Step 3A",
+          "target_heading": {
+            "step": "3A",
+            "page": 15,
+            "heading": "STEP 3A - FITNESS ASSESSMENT FOR SALVAGE + ASCT"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Relapse WITHIN 12 months OR Progression ON R-CHOP",
+          "destination": "Step 3B",
+          "condition_quote": "Relapse WITHIN 12 months OR Progression ON R-CHOP",
+          "destination_quote": "Step 3B",
+          "target_heading": {
+            "step": "3B",
+            "page": 16,
+            "heading": "STEP 3B - FITNESS ASSESSMENT FOR CAR-T CELL THERAPY"
+          },
+          "review_notes": []
+        }
+      ]
+    },
+    {
+      "source_page": 15,
+      "chapter": "14-17",
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "✓ FIT for Salvage Therapy + ASCT",
+          "destination": "Proceed to salvage chemotherapy Goal: achieve PR or better then consolidate with ASCT",
+          "condition_quote": "✓ FIT for Salvage Therapy + ASCT",
+          "destination_quote": "Proceed to salvage chemotherapy Goal: achieve PR or better then consolidate with ASCT",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "✗ NOT FIT for ASCT",
+          "destination": "Proceed to non-transplant salvage",
+          "condition_quote": "✗ NOT FIT for ASCT",
+          "destination_quote": "Proceed to non-transplant salvage",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Goal: disease control CAR-T assessment if possible",
+          "destination": "CAR-T assessment if possible",
+          "condition_quote": "Goal: disease control CAR-T assessment if possible",
+          "destination_quote": "CAR-T assessment if possible",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "PR or Better (DS 1-3)",
+          "destination": "PROCEED TO ASCT (Autologous Stem Cell)",
+          "condition_quote": "PR or Better (DS 1-3)",
+          "destination_quote": "PROCEED TO ASCT (Autologous Stem Cell)",
+          "target_heading": null,
+          "review_notes": [
+            "destination_quote missing from Docling text"
+          ]
+        },
+        {
+          "condition": "DS-4 (Partial uptake, no new sites)",
+          "destination": "Consider biopsy to confirm viable disease vs necrosis",
+          "condition_quote": "DS-4 (Partial uptake, no new sites)",
+          "destination_quote": "Consider biopsy to confirm viable disease vs necrosis",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "DS-5 (Progressive Disease or No Response)",
+          "destination": "CAR-T therapy",
+          "condition_quote": "DS-5 (Progressive Disease or No Response)",
+          "destination_quote": "CAR-T therapy",
+          "target_heading": null,
+          "review_notes": []
+        }
+      ]
+    },
+    {
+      "source_page": 23,
+      "chapter": "23-24",
+      "prognostic_scores": [
+        "FLIPI Score"
+      ],
+      "routes": [
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "watchful waiting (optimal)",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "watchful waiting (optimal)",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "Single-agent Rituximab (OPTIONAL)",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "Single-agent Rituximab (OPTIONAL)",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "375 mg/m² weekly × 4 doses",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "375 mg/m² weekly × 4 doses",
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "HIGH Tumour Burden",
+          "destination": "Proceed to Step 3 - Systemic Therapy",
+          "condition_quote": "HIGH Tumour Burden",
+          "destination_quote": "Proceed to Step 3 - Systemic Therapy",
+          "target_heading": {
+            "step": "3",
+            "page": 24,
+            "heading": "STEP 3 - FIRST-LINE SYSTEMIC THERAPY (HIGH TUMOUR BURDEN)"
+          },
+          "review_notes": []
+        }
+      ]
+    }
+  ]
+}

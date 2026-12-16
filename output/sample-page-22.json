@@ -1,0 +1,121 @@
+{
+  "status": "needs_review",
+  "source_file": "Lymphoma_Guidelines-2026.pdf",
+  "model": "medgemma2:e4b",
+  "pages": [
+    {
+      "source_page": 22,
+      "steps": [
+        {
+          "id": "s1",
+          "kind": "assessment",
+          "label": "RT → Assess at 3 months: CR/PR",
+          "quote": "RT → Assess at 3 months: CR/PR → Follow-up"
+        },
+        {
+          "id": "s2",
+          "kind": "intervention",
+          "label": "Rituximab → PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose",
+          "quote": "Rituximab → PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose"
+        },
+        {
+          "id": "s3",
+          "kind": "decision",
+          "label": "CR → Observe",
+          "quote": "CR → Observe"
+        },
+        {
+          "id": "s4",
+          "kind": "decision",
+          "label": "Residual on PET-CT → ISRT can be given if contiguous or single site disease else observe",
+          "quote": "Residual on PET-CT → ISRT can be given if contiguous or single site disease else observe"
+        },
+        {
+          "id": "s5",
+          "kind": "decision",
+          "label": "Residual on CT only → residual non-specific abnormalities - observe",
+          "quote": "Residual on CT only → residual non-specific abnormalities - observe"
+        }
+      ],
+      "branches": [
+        {
+          "start": "s1",
+          "condition": "CR/PR",
+          "destination": "s3",
+          "quote": "CR/PR → Follow-up"
+        },
+        {
+          "start": "s2",
+          "condition": "PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose",
+          "destination": "s3",
+          "quote": "Rituximab → PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose"
+        },
+        {
+          "start": "s3",
+          "condition": "CR",
+          "destination": "s3",
+          "quote": "CR → Observe"
+        },
+        {
+          "start": "s2",
+          "condition": "Residual on PET-CT",
+          "destination": "s4",
+          "quote": "Residual on PET-CT → ISRT can be given if contiguous or single site disease else observe"
+        },
+        {
+          "start": "s2",
+          "condition": "Residual on CT only",
+          "destination": "s5",
+          "quote": "Residual on CT only → residual non-specific abnormalities - observe"
+        }
+      ],
+      "abbreviations": [
+        {
+          "term": "RT",
+          "expansion": "",
+          "quote": "RT → Assess at 3 months: CR/PR → Follow-up"
+        },
+        {
+          "term": "CR/PR",
+          "expansion": "",
+          "quote": "RT → Assess at 3 months: CR/PR → Follow-up"
+        },
+        {
+          "term": "PET-CT",
+          "expansion": "",
+          "quote": "Rituximab → PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose"
+        },
+        {
+          "term": "CECT",
+          "expansion": "",
+          "quote": "Rituximab → PET-CT (optimal) or CECT Chest+Abdomen+Pelvis (essential) 6-8 weeks after last dose"
+        },
+        {
+          "term": "ISRT",
+          "expansion": "",
+          "quote": "Residual on PET-CT → ISRT can be given if contiguous or single site disease else observe"
+        },
+        {
+          "term": "CT",
+          "expansion": "",
+          "quote": "Residual on CT only → residual non-specific abnormalities - observe"
+        }
+      ],
+      "review_notes": [
+        "Verify self-loop at s3: CR → Observe",
+        "Unverified model suggestion for RT: Response Assessment",
+        "Unresolved abbreviation: RT",
+        "Unverified model suggestion for CR/PR: Complete Response/Partial Response",
+        "Unresolved abbreviation: CR/PR",
+        "Unverified model suggestion for PET-CT: Positron Emission Tomography-Computed Tomography",
+        "Unresolved abbreviation: PET-CT",
+        "Unverified model suggestion for CECT: Contrast-Enhanced Computed Tomography",
+        "Unresolved abbreviation: CECT",
+        "Unverified model suggestion for ISRT: Interventional Site-Specific Treatment",
+        "Unresolved abbreviation: ISRT",
+        "Unverified model suggestion for CT: Computed Tomography",
+        "Unresolved abbreviation: CT"
+      ]
+    }
+  ]
+}

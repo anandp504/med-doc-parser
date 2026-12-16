@@ -1,0 +1,46 @@
+default_model: openai/medgemma2:e4b-q4_K_M
+datasets:
+  pages:
+    type: file
+    path: output/inputs.json
+operations:
+  - name: extract_routes
+    type: map
+    timeout: 600
+    max_retries_per_timeout: 0
+    litellm_completion_kwargs:
+      api_base: http://127.0.0.1:11434/v1
+      api_key: ollama-local
+      extra_body:
+        reasoning_effort: none
+      temperature: 0
+      max_tokens: 2000
+    output:
+      mode: structured_output
+      schema:
+        routes: "list[{condition: str, destination: str, condition_quote: str, destination_quote: str}]"
+        prognostic_scores: "list[str]"
+    prompt: |
+      Extract explicit clinical routing from this oncology guideline page.
+      Each route pairs the complete patient condition with the immediate action or
+      numbered step that the source assigns to it. Copy the condition and destination
+      quotes verbatim from the source page. Preserve OR, negation, and qualifiers.
+      If a numbered step is given, copy its number and suffix into destination.
+      Headings and table column labels can identify the condition governing the
+      text below. Never convert nearby reference rows or risk bands into treatment
+      choices unless the page explicitly directs that action. List names of
+      prognostic scores separately. A page may have no explicit routes.
+      Use the chapter headings only to recognize references; do not extract
+      conditions or actions from them.
+
+      Chapter headings: {{ input.headings }}
+      Source page {{ input.page }}:
+      {{ input.text }}
+pipeline:
+  steps:
+    - name: routes
+      input: pages
+      operations: [extract_routes]
+  output:
+    type: file
+    path: output/routes.json

@@ -1,0 +1,307 @@
+{
+  "status": "needs_review",
+  "source_file": "Lymphoma_Guidelines-2026.pdf",
+  "model": "medgemma2:e4b",
+  "pages": [
+    {
+      "source_page": 3,
+      "steps": [
+        {
+          "id": "s1",
+          "kind": "intervention",
+          "label": "Preferred biopsy for lymphoma",
+          "quote": "Preferred: Excision biopsy of largest accessible node · Incisional or core needle biopsy if excision not feasible · USG/CT-guided core needle biopsy if no external disease · GI involvement: UGIE or colonoscopic biopsy · Cutaneous T-cell lymphoma: skin biopsy mandatory for subtype confirmation"
+        },
+        {
+          "id": "s2",
+          "kind": "assessment",
+          "label": "Staging Imaging - by Subtype",
+          "quote": "Default: Whole-body PET-CT for most lymphomas"
+        },
+        {
+          "id": "s3",
+          "kind": "assessment",
+          "label": "Most lymphomas (default)",
+          "quote": "Whole-body PET-CT"
+        },
+        {
+          "id": "s4",
+          "kind": "assessment",
+          "label": "CLL - no indication for therapy",
+          "quote": "CXR PA view + USG abdomen & pelvis"
+        },
+        {
+          "id": "s5",
+          "kind": "assessment",
+          "label": "CLL - treatment indicated",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "id": "s6",
+          "kind": "assessment",
+          "label": "Marginal zone lymphoma (all types)",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "id": "s7",
+          "kind": "assessment",
+          "label": "Mycosis fungoides - early (thin plaques)",
+          "quote": "Clinical staging only"
+        },
+        {
+          "id": "s8",
+          "kind": "assessment",
+          "label": "Mycosis fungoides - nodular/plaque, extensive skin, Sézary cells in PB",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "id": "s9",
+          "kind": "assessment",
+          "label": "Bone Marrow Examination",
+          "quote": "Aspiration + imprint + trephine · Flow cytometry if available · FISH/molecular for MCL, Burkitt, HCL"
+        },
+        {
+          "id": "s10",
+          "kind": "assessment",
+          "label": "Special & Molecular Tests",
+          "quote": "FISH · SPEP · MyD88 · TP53 · IgVH · BRAF V600E · CSF · DTPA-GFR · 2D-ECHO · Slit-lamp"
+        },
+        {
+          "id": "s11",
+          "kind": "assessment",
+          "label": "Low-grade lymphomas (general), MCL, Burkitt, T-cell lymphomas - no PB spill",
+          "quote": "YES"
+        },
+        {
+          "id": "s12",
+          "kind": "assessment",
+          "label": "CLL - unexplained cytopenia without significant nodal/organ disease",
+          "quote": "YES"
+        },
+        {
+          "id": "s13",
+          "kind": "assessment",
+          "label": "HL staged with PET-CT",
+          "quote": "NOT required"
+        },
+        {
+          "id": "s14",
+          "kind": "assessment",
+          "label": "DLBCL stage I-II on PET-CT",
+          "quote": "NOT required"
+        },
+        {
+          "id": "s15",
+          "kind": "assessment",
+          "label": "DLBCL stage III-IV - if PET-CT done and treatment won't change",
+          "quote": "NOT required"
+        },
+        {
+          "id": "s16",
+          "kind": "assessment",
+          "label": "FISH - CLL panel (17p, 11q23, 13q, 6q, trisomy 12)",
+          "quote": "CLL - at time of therapy indication; prognosis & response prediction"
+        },
+        {
+          "id": "s17",
+          "kind": "assessment",
+          "label": "FISH - t(11;14)",
+          "quote": "Ambiguous biopsy/IHC - confirm MCL"
+        },
+        {
+          "id": "s18",
+          "kind": "assessment",
+          "label": "FISH - c-MYC, BCL-2",
+          "quote": "GCB-DLBCL - screen for double-hit (DHL) lymphoma"
+        }
+      ],
+      "branches": [
+        {
+          "start": "s2",
+          "condition": "Default",
+          "destination": "s3",
+          "quote": "Default: Whole-body PET-CT for most lymphomas"
+        },
+        {
+          "start": "s3",
+          "condition": "Most lymphomas (default)",
+          "destination": "s3",
+          "quote": "Whole-body PET-CT"
+        },
+        {
+          "start": "s4",
+          "condition": "CLL - no indication for therapy",
+          "destination": "s4",
+          "quote": "CXR PA view + USG abdomen & pelvis"
+        },
+        {
+          "start": "s5",
+          "condition": "CLL - treatment indicated",
+          "destination": "s5",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "start": "s6",
+          "condition": "Marginal zone lymphoma (all types)",
+          "destination": "s6",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "start": "s7",
+          "condition": "Mycosis fungoides - early (thin plaques)",
+          "destination": "s7",
+          "quote": "Clinical staging only"
+        },
+        {
+          "start": "s8",
+          "condition": "Mycosis fungoides - nodular/plaque, extensive skin, Sézary cells in PB",
+          "destination": "s8",
+          "quote": "CECT chest + abdomen + pelvis"
+        },
+        {
+          "start": "s9",
+          "condition": "Bone Marrow Examination",
+          "destination": "s9",
+          "quote": "Aspiration + imprint + trephine · Flow cytometry if available · FISH/molecular for MCL, Burkitt, HCL"
+        },
+        {
+          "start": "s10",
+          "condition": "Special & Molecular Tests",
+          "destination": "s10",
+          "quote": "FISH · SPEP · MyD88 · TP53 · IgVH · BRAF V600E · CSF · DTPA-GFR · 2D-ECHO · Slit-lamp"
+        },
+        {
+          "start": "s11",
+          "condition": "Low-grade lymphomas (general), MCL, Burkitt, T-cell lymphomas - no PB spill",
+          "destination": "s11",
+          "quote": "YES"
+        },
+        {
+          "start": "s12",
+          "condition": "CLL - unexplained cytopenia without significant nodal/organ disease",
+          "destination": "s12",
+          "quote": "YES"
+        },
+        {
+          "start": "s13",
+          "condition": "HL staged with PET-CT",
+          "destination": "s13",
+          "quote": "NOT required"
+        },
+        {
+          "start": "s14",
+          "condition": "DLBCL stage I-II on PET-CT",
+          "destination": "s14",
+          "quote": "NOT required"
+        },
+        {
+          "start": "s15",
+          "condition": "DLBCL stage III-IV - if PET-CT done and treatment won't change",
+          "destination": "s15",
+          "quote": "NOT required"
+        },
+        {
+          "start": "s16",
+          "condition": "FISH - CLL panel (17p, 11q23, 13q, 6q, trisomy 12)",
+          "destination": "s16",
+          "quote": "CLL - at time of therapy indication; prognosis & response prediction"
+        },
+        {
+          "start": "s17",
+          "condition": "FISH - t(11;14)",
+          "destination": "s17",
+          "quote": "Ambiguous biopsy/IHC - confirm MCL"
+        },
+        {
+          "start": "s18",
+          "condition": "FISH - c-MYC, BCL-2",
+          "destination": "s18",
+          "quote": "GCB-DLBCL - screen for double-hit (DHL) lymphoma"
+        }
+      ],
+      "abbreviations": [
+        {
+          "term": "CLL",
+          "expansion": "",
+          "quote": "CLL"
+        },
+        {
+          "term": "PET-CT",
+          "expansion": "",
+          "quote": "PET-CT"
+        },
+        {
+          "term": "CECT",
+          "expansion": "",
+          "quote": "CECT"
+        },
+        {
+          "term": "FISH",
+          "expansion": "",
+          "quote": "FISH"
+        },
+        {
+          "term": "MCL",
+          "expansion": "",
+          "quote": "MCL"
+        },
+        {
+          "term": "HCL",
+          "expansion": "",
+          "quote": "HCL"
+        },
+        {
+          "term": "DLBCL",
+          "expansion": "",
+          "quote": "DLBCL"
+        },
+        {
+          "term": "GCB-DLBCL",
+          "expansion": "",
+          "quote": "GCB-DLBCL"
+        },
+        {
+          "term": "DHL",
+          "expansion": "",
+          "quote": "DHL"
+        }
+      ],
+      "review_notes": [
+        "Verify self-loop at s3: Whole-body PET-CT",
+        "Verify self-loop at s4: CXR PA view + USG abdomen & pelvis",
+        "Verify self-loop at s5: CECT chest + abdomen + pelvis",
+        "Verify self-loop at s6: CECT chest + abdomen + pelvis",
+        "Verify self-loop at s7: Clinical staging only",
+        "Verify self-loop at s8: CECT chest + abdomen + pelvis",
+        "Verify self-loop at s9: Aspiration + imprint + trephine · Flow cytometry if available · FISH/molecular for MCL, Burkitt, HCL",
+        "Verify self-loop at s10: FISH · SPEP · MyD88 · TP53 · IgVH · BRAF V600E · CSF · DTPA-GFR · 2D-ECHO · Slit-lamp",
+        "Verify self-loop at s11: YES",
+        "Verify self-loop at s12: YES",
+        "Verify self-loop at s13: NOT required",
+        "Verify self-loop at s14: NOT required",
+        "Verify self-loop at s15: NOT required",
+        "Verify self-loop at s16: CLL - at time of therapy indication; prognosis & response prediction",
+        "Verify self-loop at s17: Ambiguous biopsy/IHC - confirm MCL",
+        "Verify self-loop at s18: GCB-DLBCL - screen for double-hit (DHL) lymphoma",
+        "Unverified model suggestion for CLL: Chronic Lymphocytic Leukemia",
+        "Unresolved abbreviation: CLL",
+        "Unverified model suggestion for PET-CT: Positron Emission Tomography-Computed Tomography",
+        "Unresolved abbreviation: PET-CT",
+        "Unverified model suggestion for CECT: Contrast-Enhanced Computed Tomography",
+        "Unresolved abbreviation: CECT",
+        "Unverified model suggestion for FISH: Fluorescence In Situ Hybridization",
+        "Unresolved abbreviation: FISH",
+        "Unverified model suggestion for MCL: Mantle Cell Lymphoma",
+        "Unresolved abbreviation: MCL",
+        "Unverified model suggestion for HCL: Hairy Cell Leukemia",
+        "Unresolved abbreviation: HCL",
+        "Unverified model suggestion for DLBCL: Diffuse Large B-cell Lymphoma",
+        "Unresolved abbreviation: DLBCL",
+        "Unverified model suggestion for GCB-DLBCL: Germinal Center B-cell Diffuse Large B-cell Lymphoma",
+        "Unresolved abbreviation: GCB-DLBCL",
+        "Unverified model suggestion for DHL: Double-Hit",
+        "Unresolved abbreviation: DHL"
+      ]
+    }
+  ]
+}
