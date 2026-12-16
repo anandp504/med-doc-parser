@@ -22,4 +22,4 @@ The local DocETL pipeline recovered **9 of 10 expected condition–destination p
 
 **Method.** Both runs used the same MedGemma 2 E4B GGUF weights. The baseline received page images and text and produced a general workflow graph. The pilot read Docling text, received a heading index from nine manually grouped context pages, and extracted a narrower route schema. The expected cases came from the PDF, independently of the model prompt. Several pages were selected because of known baseline failures. The observed gain belongs to the combined pipeline design. Held-out guidelines and clinician review are still needed for a deployment estimate.
 
-[Source PDF](../Lymphoma_Guidelines-2026.pdf) · [Previous output](lymphoma-workflow-extraction.json) · [Pilot output](pilot-output.json) · [Source checks](../docetl/rubric.md) · [Replay the comparison](../docetl/README.md)
+[Source PDF](../../Lymphoma_Guidelines-2026.pdf) · [Previous output](../../original-extractor/output/lymphoma-workflow-extraction.json) · [Pilot output](pilot-output.json) · [Source checks](../rubric.md) · [Replay the comparison](../README.md)

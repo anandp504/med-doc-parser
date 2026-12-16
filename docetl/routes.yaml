@@ -2,7 +2,7 @@ default_model: openai/medgemma2:e4b-q4_K_M
 datasets:
   pages:
     type: file
-    path: output/inputs.json
+    path: docetl/output/inputs.json
 operations:
   - name: extract_routes
     type: map
@@ -43,4 +43,4 @@ pipeline:
       operations: [extract_routes]
   output:
     type: file
-    path: output/routes.json
+    path: docetl/output/routes.json
