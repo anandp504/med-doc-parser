@@ -6,10 +6,15 @@ The [original extractor](original-extractor/) processes pages independently. The
 
 ## Original extractor setup
 
-Requires Python 3.12 and a running local Ollama server.
+Run from the repository root with Python 3.12 and a running local Ollama server. Create the environment once.
 
 ```sh
 python3.12 -m venv .venv
+```
+
+Activate it in each new shell. Install the dependencies and pull the model on first use.
+
+```sh
 source .venv/bin/activate
 python -m pip install -r original-extractor/requirements.txt
 ollama pull medgemma2:e4b
