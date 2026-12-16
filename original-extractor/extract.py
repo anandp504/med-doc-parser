@@ -59,7 +59,12 @@ Copy short verbatim labels and evidence quotes. Keep eligibility, negation, alte
 units, timing, and qualifiers such as "consider" with their own step or branch.
 Give each step a unique local ID (s1, s2, ...). A branch must connect two IDs on this
 page. Copy its printed condition or use an empty string for an unconditional arrow.
-Use arrows and explicit text to establish connections. Reading order alone is insufficient.
+Use arrows, table headers and explicit text to establish connections. A heading can
+govern a whole box or column. Keep checklist logic (all, any, none, exceptions)
+together. A single criterion, risk band, dose or nearby box does not establish a
+new route by itself. Attach doses and schedules to their intervention. Preserve
+the difference between preferred, optional and required actions. If the image
+and text disagree on a connection, describe the uncertainty in review_notes.
 Record uncertain connections and continuations to other pages in review_notes.
 Keep abbreviations as printed. Expand only if the page explicitly pairs term and expansion;
 otherwise use an empty expansion. Never supply missing doses or conditions from memory.

@@ -18,24 +18,42 @@ operations:
     output:
       mode: structured_output
       schema:
-        routes: "list[{condition: str, destination: str, condition_quote: str, destination_quote: str}]"
+        routes: "list[{condition: str, destination: str, condition_quote: str, destination_quote: str, continuation_quote: str}]"
         prognostic_scores: "list[str]"
     prompt: |
-      Extract explicit clinical routing from this oncology guideline page.
-      Each route pairs the complete patient condition with the immediate action or
-      numbered step that the source assigns to it. Copy the condition and destination
-      quotes verbatim from the source page. Preserve OR, negation, and qualifiers.
-      If a numbered step is given, copy its number and suffix into destination.
-      Headings and table column labels can identify the condition governing the
-      text below. Never convert nearby reference rows or risk bands into treatment
-      choices unless the page explicitly directs that action. List names of
-      prognostic scores separately. A page may have no explicit routes.
-      Use the chapter headings only to recognize references; do not extract
-      conditions or actions from them.
+      Extract explicit condition-to-action routes from the focus page. For each branch,
+      copy its governing condition and its immediate action or printed destination.
+      Use the heading of a box or column when it names the branch. Preserve the
+      whole decision including AND, OR, exclusions, thresholds and timing. Keep
+      eligibility findings together. Keep doses and preferences with the action.
+      A list, a risk band or reading order alone does not establish a route.
+      List named prognostic scores separately.
 
-      Chapter headings: {{ input.headings }}
-      Source page {{ input.page }}:
+      Copy condition_quote and destination_quote verbatim from the focus page.
+      Keep printed abbreviations and references. Use the glossary for interpretation.
+      A next-page fragment may qualify an action already printed on the focus page.
+      If it clearly does, keep the qualifier and copy it into continuation_quote.
+      Otherwise leave continuation_quote empty. Emit each supported pair once.
+      Stop when the distinct branches are exhausted. Empty lists are valid.
+
+      Referenced chapter headings: {{ input.headings }}
+      Local definitions: {{ input.glossary }}
+      {% for neighbor in input.neighbors %}
+      Excerpt from physical page {{ neighbor.page }} (context only):
+      {{ neighbor.text }}
+      {% endfor %}
+      Focus page {{ input.page }}:
       {{ input.text }}
+      {% for figure in input.figures if figure %}
+      Figure {{ loop.index }} on this page. Text cells can wrap one option over
+      several lines. Read the entire option, including combination components,
+      before quoting it. If several groups explicitly share a choice, keep the
+      groups together and record each complete alternative once. Use a printed
+      subgroup or outcome as the condition. A box title or option number alone
+      cannot determine eligibility. Check which arrow or sentence supports the
+      connection. Skip it if the flattened figure leaves the association unclear.
+      {{ figure }}
+      {% endfor %}
 pipeline:
   steps:
     - name: routes

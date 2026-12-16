@@ -1,0 +1,375 @@
+{
+  "status": "needs_review",
+  "source_file": "Lymphoma_Guidelines-2026.pdf",
+  "explicit_definitions_by_chapter": {
+    "8-10": [
+      {
+        "term": "DLBCL",
+        "expansion": "Diffuse Large B-Cell Lymphoma",
+        "source_page": 8,
+        "quote": "Diffuse Large B-Cell Lymphoma (DLBCL)"
+      },
+      {
+        "term": "PMBCL",
+        "expansion": "Primary Mediastinal B-Cell Lymphoma",
+        "source_page": 8,
+        "quote": "Primary Mediastinal B-Cell Lymphoma (PMBCL)"
+      },
+      {
+        "term": "EOT",
+        "expansion": "End-of-treatment",
+        "source_page": 9,
+        "quote": "End-of-treatment (EOT)"
+      },
+      {
+        "term": "CMR",
+        "expansion": "Complete Metabolic Response",
+        "source_page": 9,
+        "quote": "Complete Metabolic Response (CMR)"
+      },
+      {
+        "term": "PR",
+        "expansion": "Partial Response",
+        "source_page": 9,
+        "quote": "Partial Response (PR)"
+      },
+      {
+        "term": "DHL",
+        "expansion": "Double-Hit Lymphoma",
+        "source_page": 9,
+        "quote": "Double-Hit Lymphoma (DHL)"
+      }
+    ],
+    "14-17": [
+      {
+        "term": "ASCT",
+        "expansion": "Autologous Stem Cell Transplant",
+        "source_page": 15,
+        "quote": "Autologous Stem Cell Transplant (ASCT)"
+      }
+    ],
+    "23-24": [
+      {
+        "term": "CR",
+        "expansion": "Complete Response",
+        "source_page": 24,
+        "quote": "Complete Response (CR)"
+      },
+      {
+        "term": "PR",
+        "expansion": "Partial Response",
+        "source_page": 24,
+        "quote": "Partial Response (PR)"
+      }
+    ]
+  },
+  "model": "openai/medgemma2:e4b-q4_K_M",
+  "docetl_seconds": 0.02,
+  "pages": [
+    {
+      "source_page": 8,
+      "chapter": "8-10",
+      "review_notes": [
+        "Verify diagram arrows and column alignment against the PDF."
+      ],
+      "unassigned_continuations": [],
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "Normal cardiac function (LVEF ≥ 50%) AND Age < 70 years (relative threshold) AND No uncontrolled comorbidities: - CAD without RWMA / recent MI - DM without end-organ damage - No recent CVA - No CKD-ESRD",
+          "destination": "Proceed to fitness assessment before deciding treatment intent and regimen",
+          "condition_quote": "Normal cardiac function (LVEF ≥ 50%) \nAge < 70 years (relative threshold) \nNo uncontrolled comorbidities: \n- CAD without RWMA / recent MI \n- DM without end-organ damage \n- No recent CVA \n- No CKD-ESRD",
+          "destination_quote": "Proceed to fitness assessment before deciding treatment intent and regimen",
+          "continuation_quote": "",
+          "condition_heading": "✓ FIT for R-CHOP",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Quotes occur under different headings or in different figures; verify the connection"
+          ]
+        },
+        {
+          "condition": "Significant cardiac dysfunction OR Age > 70 years with frailty OR Uncontrolled DM with end-organ damage OR Recent CVA or CKD-ESRD",
+          "destination": "See Step 5 for unfit/frail regimens",
+          "condition_quote": "Significant cardiac dysfunction Age > 70 years with frailty Uncontrolled DM with end-organ damage Recent CVA or CKD-ESRD",
+          "destination_quote": "See Step 5 for unfit/frail regimens",
+          "continuation_quote": "",
+          "condition_heading": "✗ NOT FIT for R-CHOP",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": {
+            "kind": "step",
+            "step": "5",
+            "page": 10,
+            "heading": "STEP 5 - REGIMENS FOR PATIENTS NOT FIT FOR R-CHOP"
+          },
+          "review_notes": []
+        }
+      ],
+      "unverified_routes": []
+    },
+    {
+      "source_page": 14,
+      "chapter": "14-17",
+      "review_notes": [
+        "Verify diagram arrows and column alignment against the PDF."
+      ],
+      "unassigned_continuations": [],
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "Relapse AFTER 12 months of R-CHOP completion",
+          "destination": "Proceed to Step 3A",
+          "condition_quote": "Relapse AFTER 12 months of R-CHOP completion",
+          "destination_quote": "Proceed to Step 3A",
+          "continuation_quote": "",
+          "condition_heading": "⏱ Relapse AFTER 12 months of R-CHOP completion",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": {
+            "kind": "step",
+            "step": "3A",
+            "page": 15,
+            "heading": "STEP 3A - FITNESS ASSESSMENT FOR SALVAGE + ASCT"
+          },
+          "review_notes": []
+        },
+        {
+          "condition": "Relapse WITHIN 12 months OR Progression ON R-CHOP",
+          "destination": "Proceed to Step 3B",
+          "condition_quote": "Relapse WITHIN 12 months OR Progression ON R-CHOP",
+          "destination_quote": "Proceed to Step 3B",
+          "continuation_quote": "",
+          "condition_heading": "⚡ Relapse WITHIN 12 months OR Progression ON R-CHOP",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": {
+            "kind": "step",
+            "step": "3B",
+            "page": 16,
+            "heading": "STEP 3B - FITNESS ASSESSMENT FOR CAR-T CELL THERAPY"
+          },
+          "review_notes": []
+        }
+      ],
+      "unverified_routes": []
+    },
+    {
+      "source_page": 15,
+      "chapter": "14-17",
+      "review_notes": [
+        "Verify diagram arrows and column alignment against the PDF."
+      ],
+      "unassigned_continuations": [],
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "✓ FIT for Salvage Therapy + ASCT",
+          "destination": "Proceed to salvage chemotherapy Goal: achieve PR or better then consolidate with ASCT",
+          "condition_quote": "✓ FIT for Salvage Therapy + ASCT",
+          "destination_quote": "Proceed to salvage chemotherapy Goal: achieve PR or better then consolidate with ASCT",
+          "continuation_quote": "",
+          "condition_heading": "✓ FIT for Salvage Therapy + ASCT",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "✗ NOT FIT for ASCT",
+          "destination": "Proceed to non-transplant salvage",
+          "condition_quote": "✗ NOT FIT for ASCT",
+          "destination_quote": "Proceed to non-transplant salvage",
+          "continuation_quote": "",
+          "condition_heading": "✗ NOT FIT for ASCT",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "R-GEMOX",
+          "destination": "3 cycles Then PET-CT assessment",
+          "condition_quote": "R-GEMOX",
+          "destination_quote": "3 cycles Then PET-CT assessment",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "R-GDP",
+          "destination": "3 cycles Then PET-CT assessment",
+          "condition_quote": "R-GDP",
+          "destination_quote": "3 cycles Then PET-CT assessment",
+          "continuation_quote": "",
+          "condition_heading": "R-GDP",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Pola-R-GEMOX",
+          "destination": "3 cycles Then PET-CT assessment",
+          "condition_quote": "Pola-R-GEMOX",
+          "destination_quote": "3 cycles Then PET-CT assessment",
+          "continuation_quote": "",
+          "condition_heading": "Pola-R-GEMOX",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Quotes occur under different headings or in different figures; verify the connection"
+          ]
+        },
+        {
+          "condition": "PR or Better (DS 1-3)",
+          "destination": "PROCEED TO ASCT (Autologous Stem Cell",
+          "condition_quote": "PR or Better (DS 1-3)",
+          "destination_quote": "PROCEED TO ASCT (Autologous Stem Cell",
+          "continuation_quote": "",
+          "condition_heading": "PR or Better (DS 1-3)",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "DS-4 (Partial uptake, no new sites)",
+          "destination": "Consider biopsy to confirm viable disease vs necrosis",
+          "condition_quote": "DS-4 (Partial uptake, no new sites)",
+          "destination_quote": "Consider biopsy to confirm viable disease vs necrosis",
+          "continuation_quote": "",
+          "condition_heading": "DS-4 (Partial uptake, no new sites)",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "DS-5 (Progressive Disease or No Response)",
+          "destination": "CAR-T therapy",
+          "condition_quote": "DS-5 (Progressive Disease or No Response)",
+          "destination_quote": "CAR-T therapy",
+          "continuation_quote": "",
+          "condition_heading": "DS-5 (Progressive Disease or No Response)",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        }
+      ],
+      "unverified_routes": []
+    },
+    {
+      "source_page": 23,
+      "chapter": "23-24",
+      "review_notes": [
+        "Verify diagram arrows and column alignment against the PDF."
+      ],
+      "unassigned_continuations": [
+        {
+          "page": 24,
+          "text": "(if patient unwilling to be on watchful waiting)"
+        }
+      ],
+      "prognostic_scores": [
+        "FLIPI Score"
+      ],
+      "routes": [
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "Treatment: watchful waiting (optimal)",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "Treatment: watchful waiting (optimal)",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "Single-agent Rituximab (OPTIONAL)",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "Single-agent Rituximab (OPTIONAL)",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "HIGH Tumour Burden",
+          "destination": "Proceed to Step 3 - Systemic Therapy",
+          "condition_quote": "HIGH Tumour Burden",
+          "destination_quote": "Proceed to Step 3 - Systemic Therapy",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": {
+            "kind": "step",
+            "step": "3",
+            "page": 24,
+            "heading": "STEP 3 - FIRST-LINE SYSTEMIC THERAPY (HIGH TUMOUR BURDEN)"
+          },
+          "review_notes": []
+        }
+      ],
+      "unverified_routes": [
+        {
+          "condition": "LOW Tumour Burden",
+          "destination": "375 mg/m² weekly × 4 doses",
+          "condition_quote": "LOW Tumour Burden",
+          "destination_quote": "375 mg/m² weekly × 4 doses",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": false,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Destination is only a dose schedule or ends with an unfinished alternative"
+          ]
+        },
+        {
+          "condition": "HIGH Tumour Burden",
+          "destination": "PET-CT (optimal) OR",
+          "condition_quote": "HIGH Tumour Burden",
+          "destination_quote": "PET-CT (optimal) OR",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": false,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Destination is only a dose schedule or ends with an unfinished alternative"
+          ]
+        }
+      ]
+    }
+  ]
+}

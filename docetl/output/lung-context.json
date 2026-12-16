@@ -1,0 +1,165 @@
+{
+  "status": "needs_review",
+  "source_file": "Metastatic_NSCLC_Management_Flowchart.docx.pdf",
+  "explicit_definitions_by_chapter": {
+    "1-1": [
+      {
+        "term": "NSCLC",
+        "expansion": "Non-Small Cell Lung Cancer",
+        "source_page": 1,
+        "quote": "Non-Small Cell Lung Cancer (NSCLC)"
+      }
+    ]
+  },
+  "model": "openai/medgemma2:e4b-q4_K_M",
+  "docetl_seconds": 0.03,
+  "pages": [
+    {
+      "source_page": 1,
+      "chapter": "1-1",
+      "review_notes": [
+        "Verify diagram arrows and column alignment against the PDF."
+      ],
+      "unassigned_continuations": [],
+      "prognostic_scores": [],
+      "routes": [
+        {
+          "condition": "PD-L1 < 1% (IHC)",
+          "destination": "Nivolumab + Ipilimumab + Chemotherapy (Platinum Doublet) #",
+          "condition_quote": "PD-L1 < 1% (IHC)",
+          "destination_quote": "Nivolumab + Ipilimumab + Chemotherapy (Platinum Doublet) #",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Targetable Drivers Identified",
+          "destination": "Please see next page *",
+          "condition_quote": "Targetable Drivers Identified",
+          "destination_quote": "Please see next page *",
+          "continuation_quote": "",
+          "condition_heading": "Molecular Testing - Comprehensive Testing (Tissue Biopsy): IHC, FISH, NGS",
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "PD-L1 ≥ 50% and PD-L1 1-49% both proceed to the same choice of first-line regimen below",
+          "destination": "Option 1: Chemotherapy (Platinum Doublet) $ + Pembrolizumab # (preferred if visceral or rapidly progressive disease)",
+          "condition_quote": "PD-L1 ≥ 50% and PD-L1 1-49% both proceed to the same choice of first-line regimen below",
+          "destination_quote": "Option 1: Chemotherapy (Platinum Doublet) $ + Pembrolizumab # (preferred if visceral or rapidly progressive disease)",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "By Histology",
+          "destination": "Option 2: Pembrolizumab # / Atezolizumab #",
+          "condition_quote": "By Histology",
+          "destination_quote": "Option 2: Pembrolizumab # / Atezolizumab #",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "upon progression",
+          "destination": "Chemotherapy $ +/- Bevacizumab/Ramucirumab # (for non-squamous)",
+          "condition_quote": "upon progression",
+          "destination_quote": "Chemotherapy $ +/- Bevacizumab/Ramucirumab # (for non-squamous)",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Squamous",
+          "destination": "Chemotherapy (Paclitaxel + Carboplatin) $ + Pembrolizumab # , followed by Pembrolizumab # Maintenance",
+          "condition_quote": "Squamous",
+          "destination_quote": "Chemotherapy (Paclitaxel + Carboplatin) $ + Pembrolizumab # , followed by Pembrolizumab # Maintenance",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "Adenocarcinoma",
+          "destination": "Chemotherapy (Pemetrexed + Carboplatin) $ + Pembrolizumab # , followed by Pembrolizumab # + Pemetrexed",
+          "condition_quote": "Adenocarcinoma",
+          "destination_quote": "Chemotherapy (Pemetrexed + Carboplatin) $ + Pembrolizumab # , followed by Pembrolizumab # + Pemetrexed",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        },
+        {
+          "condition": "upon progression",
+          "destination": "2nd Line Chemotherapy - Docetaxel / Gemcitabine $",
+          "condition_quote": "upon progression",
+          "destination_quote": "2nd Line Chemotherapy - Docetaxel / Gemcitabine $",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": true,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": []
+        }
+      ],
+      "unverified_routes": [
+        {
+          "condition": "PD-L1 ≥ 50% (IHC)",
+          "destination": "Chemotherapy (Platinum Doublet) $",
+          "condition_quote": "PD-L1 ≥ 50% (IHC)",
+          "destination_quote": "Chemotherapy (Platinum Doublet) $",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": false,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Destination quote stops at a plus sign joining additional text in the same block"
+          ]
+        },
+        {
+          "condition": "PD-L1 1-49% (IHC)",
+          "destination": "Chemotherapy (Platinum Doublet) $",
+          "condition_quote": "PD-L1 1-49% (IHC)",
+          "destination_quote": "Chemotherapy (Platinum Doublet) $",
+          "continuation_quote": "",
+          "condition_heading": null,
+          "focus_quotes_present": true,
+          "evidence_complete": false,
+          "continuation_evidence": null,
+          "target_heading": null,
+          "review_notes": [
+            "Destination quote stops at a plus sign joining additional text in the same block"
+          ]
+        }
+      ]
+    }
+  ]
+}

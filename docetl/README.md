@@ -1,13 +1,14 @@
 # DocETL oncology routing pilot
 
-Docling prepares page text. DocETL asks the local MedGemma GGUF model for condition–destination pairs, source quotes and prognostic score names. Python flags unmatched quotes and looks up numbered destinations within the supplied chapter range. A separate exact-initials rule indexes explicit abbreviation definitions with their source pages.
+Docling extracts page text and recovers text cells inside figures when available. DocETL gives local MedGemma the focus page, referenced chapter headings, unambiguous local definitions, and a short opening fragment from the next page when it looks like a continuation within the same chapter. Each route needs two focus-page quotes. A cross-page qualifier also needs a separately matched quote and page number. Candidates with missing quotes, clipped combinations, dose-only destinations or unfinished alternatives go into `unverified_routes`. Unmatched next-page fragments stay available in `unassigned_continuations`.
 
 ```mermaid
 flowchart TD
-    pdf["Guideline PDF"] --> pages["Docling extracts page text by chapter"]
-    pages -->|Selected pages and chapter headings| model["DocETL + local MedGemma extract routes and scores"]
-    model --> checks["Check source quotes and resolve step links"]
+    pdf["Guideline PDF"] --> pages["Docling extracts page and figure text"]
+    pages -->|Focus page and chapter context| model["DocETL + local MedGemma extract routes and scores"]
+    model --> checks["Check quotes, continuations and references"]
     pages -->|All prepared pages| glossary["Index explicit abbreviation definitions"]
+    glossary -->|Terms on focus page| model
     checks --> draft["Workflow JSON for review"]
     glossary --> draft
 ```
@@ -39,13 +40,19 @@ ollama pull medgemma2:e4b-q4_K_M
 python docetl/run.py docetl/output/pages.json --pages 8 14 15 23 --output docetl/output/rerun.json
 ```
 
-Compare the saved runs with the source checks.
+Compare the two saved baselines and the new run on the lymphoma pilot checks.
 
 ```sh
 python docetl/evaluate.py original-extractor/output/lymphoma-workflow-extraction.json
 python docetl/evaluate.py docetl/output/pilot-output.json
+python docetl/evaluate.py docetl/output/rerun.json
 ```
 
-The chapter ranges supply context for links. Only the four specified source pages receive model calls. The output is a review draft. A quote match verifies text presence, while a unique heading match verifies where a step exists. A reviewer still needs to verify that each condition leads to its proposed destination.
+The chapter ranges supply context for links. Only the four specified source pages receive model calls. The output is a review draft. Review the PDF for diagram arrows, column alignment, and flagged routes with quotes from different sections. Older prepared page files still work. Rerun preparation to include figure text.
 
 See the [comparison](output/results.md), [grading rubric](rubric.md), [saved output](output/pilot-output.json) and [DocETL configuration](routes.yaml).
+
+## Context checks
+
+- [Lymphoma, four pages](output/lymphoma-context.json) recovered 9/10 expected routes and 3/4 complete cross-page links, matching the prior pilot. Page 23 sends a standalone dose and an unfinished alternative to review. The qualifier on page 24 is saved for review because the model did not attach it.
+- [Lung cancer, one figure-heavy page](output/lung-context.json) recovered both histology-specific branches absent from the previous run on that page. Two clipped combination regimens went to review. One alternative still has an ambiguous eligibility condition. This was a source spot-check.
