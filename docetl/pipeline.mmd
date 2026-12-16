@@ -1,0 +1,8 @@
+flowchart TD
+    pdf["Guideline PDF"] --> pages["Docling extracts page and figure text"]
+    pages -->|Focus page and chapter context| model["DocETL + local MedGemma extract routes and scores"]
+    model --> checks["Check quotes, continuations and references"]
+    pages -->|All prepared pages| glossary["Index explicit abbreviation definitions"]
+    glossary -->|Terms on focus page| model
+    checks --> draft["Workflow JSON for review"]
+    glossary --> draft

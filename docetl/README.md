@@ -13,6 +13,19 @@ flowchart TD
     glossary --> draft
 ```
 
+[View the diagram as a PNG](pipeline.png) · [Mermaid source](pipeline.mmd)
+
+## DocETL and the Claude skill
+
+**Use the Claude skill for the webapp encoding.** It inspects rendered flowcharts and builds linked decisions, interventions, and schedules. **DocETL’s strongest role is an independent check on which branches the PDF actually prints.** It produces a condition quote and an action quote for each accepted route, so a reviewer can compare an encoded transition with the source even when the workflow passes structural validation.
+
+| Spot-check against the lymphoma PDF | What the two outputs show |
+| --- | --- |
+| Page 14, relapse decision | DocETL extracts the two printed branches. Claude encodes both and adds an entry to Pathway C to make it reachable. Claude explicitly labels that entry as an encoder decision. A reviewer can use the difference to decide whether to approve the extra connection. [Claude decision table](../../cdss-guidelines-review/encoding/lymphoma-2026-v2/guidelines/dlbcl-rr-2026.json) |
+| Pages 23–24, optional rituximab | Claude correctly attaches the patient’s decision to decline observation as an eligibility condition. DocETL leaves that qualifier unassigned and sends the standalone dose to review. Claude is more complete on this case. [Claude intervention](../../cdss-guidelines-review/encoding/lymphoma-2026-v2/guidelines/follicular-2026.json) · [DocETL routes and review items](output/lymphoma-context.json) |
+
+The pilot’s 9/10 score measures recovery of selected routes in one guideline. The comparison above was manual. A case for adding DocETL would be fewer missed or unsupported transitions, or less reviewer time, when reviewers use both outputs on previously unseen guidelines. Neither benefit has been measured yet.
+
 ## Reproduce
 
 Run from the repository root after the [original extractor setup](../README.md#original-extractor-setup).
